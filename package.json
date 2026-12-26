@@ -21,6 +21,7 @@
     "@capacitor/core": "8",
     "@capacitor/screen-orientation": "8",
     "@capacitor/splash-screen": "8",
+    "@capacitor-community/admob": "^8.0.0",
     "@capacitor/status-bar": "8",
     "@google/genai": "^2.4.0",
     "@tailwindcss/vite": "^4.3.3",
