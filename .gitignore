@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Android / Capacitor local build outputs & signing secrets
+android/local.properties
+android/.gradle/
+android/app/build/
+*.keystore
+*.jks
+key.properties
